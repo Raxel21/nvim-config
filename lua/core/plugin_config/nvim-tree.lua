@@ -9,11 +9,10 @@ api.events.subscribe(Event.TreeOpen, function()
 end)
 
 local function opvert_on_attach(bufnr)
-
   local function opts(desc)
     return { desc = 'nvim-tree: ' .. desc, buffer = bufnr, noremap = true, silent = true, nowait = true }
   end
-
+  
   api.map.on_attach.default(bufnr)
 
   vim.keymap.set('n', '<Leader>nv', api.node.open.vertical, opts('Open: Vertical split'))

@@ -19,6 +19,18 @@ return require('packer').startup(function(use)
   use 'nvim-lualine/lualine.nvim'
   use 'christoomey/vim-tmux-navigator'
   use 'nvim-treesitter/nvim-treesitter'
+
+  use({
+    'mason-org/mason.nvim',
+    'mason-org/mason-lspconfig.nvim',
+    'neovim/nvim-lspconfig'
+  })
+
+  use 'hrsh7th/nvim-cmp'
+  use 'hrsh7th/cmp-nvim-lsp'
+  use 'hrsh7th/cmp-buffer'
+  use 'L3MON4D3/LuaSnip'
+
   use {
     'nvim-telescope/telescope.nvim', version = '*',
     requires = { {'nvim-lua/plenary.nvim'} }
