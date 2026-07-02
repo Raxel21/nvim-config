@@ -19,6 +19,13 @@ return require('packer').startup(function(use)
   use 'nvim-lualine/lualine.nvim'
   use 'christoomey/vim-tmux-navigator'
   use 'nvim-treesitter/nvim-treesitter'
+  use ({
+    'windwp/nvim-autopairs',
+    event = "InsertEnter",
+    config = function()
+      require('nvim-autopairs').setup {}
+    end
+  })
 
   use({
     'mason-org/mason.nvim',
